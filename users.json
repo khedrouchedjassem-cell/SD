@@ -1,0 +1,7 @@
+{
+  "users": [
+    {"username":"test_user","password":"45067391d1978eeee40d3f5523a6bb752894e8093b55df76929446877110adfa","email":"test_user@gmail.com","createdAt":"2026-04-08T08:05:09.702272500Z"},
+    {"username":"user_cli","password":"eb67e27e0debde7dc7d588ace150163e3ea660b2abcaaf7863f5afc677332c09","email":"user_cli@gmail.com","createdAt":"2026-04-08T08:08:48.410979900Z"},
+    {"username":"test","password":"9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08","email":"test@gmail.com","createdAt":"2026-04-22T12:34:22.745668Z"}
+  ]
+}
